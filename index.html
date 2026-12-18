@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sala de Juegos | Kevin Martínez</title>
+  <meta name="description" content="Sala de juegos web oscura, liviana y mobile-first. Jugá Armá la PC contra reloj con tutorial paso a paso.">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='14' fill='%2307090f' stroke='%23FFA500' stroke-width='3.5'/%3E%3Crect x='13' y='21' width='38' height='22' rx='10' fill='%23131826' stroke='%2300d4ff' stroke-width='2.5'/%3E%3Crect x='20' y='29' width='10' height='3.5' rx='1.5' fill='%23FFA500'/%3E%3Crect x='23.25' y='25.75' width='3.5' height='10' rx='1.5' fill='%23FFA500'/%3E%3Ccircle cx='39' cy='29' r='2.3' fill='%2300d4ff'/%3E%3Ccircle cx='44' cy='33' r='2.3' fill='%23FFA500'/%3E%3Ccircle cx='39' cy='37' r='2.3' fill='%2316c784'/%3E%3C/svg%3E">
+  <link rel="alternate icon" href="./assets/favicon-DOI_W6NR.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+  <script type="module" crossorigin src="./assets/index-Cpuz_YBf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BIxgjJo6.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Barra superior global -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand-btn" id="btn-home-brand" aria-label="Ir al menú de Sala de Juegos">
+        <span class="brand-icon" aria-hidden="true">🎮</span>
+        <span class="brand-text">SALA DE <strong>JUEGOS</strong></span>
+      </button>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="btn-mute" aria-pressed="false" aria-label="Silenciar sonidos">
+          <span id="mute-icon" aria-hidden="true">🔊</span>
+          <span class="mute-label" id="mute-label">Sonido</span>
+        </button>
+        <a href="https://walthier.github.io/Curriculum/" target="_blank" rel="noopener noreferrer" class="portfolio-link">
+          ← Portfolio
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+
+    <!-- =================================================================
+         VISTA 1: MENÚ PRINCIPAL (SALA DE JUEGOS)
+         ================================================================= -->
+    <section id="view-hub" class="view is-active" aria-labelledby="hub-title">
+      <div class="hub-hero">
+        <span class="eyebrow">✦ ARCADE WEB • MOBILE-FIRST</span>
+        <h1 id="hub-title" class="hub-title">Elegí un juego</h1>
+        <p class="hub-subtitle">
+          Minijuegos rápidos hechos con HTML, CSS y JavaScript puro. Pensados para jugar cómodo desde el celular o la compu.
+        </p>
+      </div>
+
+      <div class="games-grid">
+        <!-- Juego 1: Armá la PC contra reloj (Disponible) -->
+        <article class="game-card game-card-featured">
+          <div class="game-card-top">
+            <span class="badge badge-live">● DISPONIBLE</span>
+            <span class="game-genre">Hardware · Contra reloj</span>
+          </div>
+
+          <div class="game-art" aria-hidden="true">
+            <div class="art-tower">
+              <div class="art-mobo">
+                <span class="art-cpu"></span>
+                <span class="art-ram"></span>
+                <span class="art-gpu"></span>
+              </div>
+              <div class="art-bottom">
+                <span class="art-psu"></span>
+                <span class="art-timer">02:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="game-card-body">
+            <h2 class="game-title">Armá la PC contra reloj</h2>
+            <p class="game-desc">
+              Arrastrá o tocá los 8 componentes para ensamblar una computadora en el orden y lugar correctos antes de que el reloj llegue a cero.
+            </p>
+            <div class="meta-chips">
+              <span class="chip">8 piezas</span>
+              <span class="chip">Tutorial paso a paso</span>
+              <span class="chip">Drag o toque</span>
+            </div>
+          </div>
+
+          <button type="button" class="btn btn-primary btn-block" id="btn-open-pc-game">
+            Jugar ahora →
+          </button>
+        </article>
+
+        <!-- ESPACIO PREPARADO PARA SUMAR NUEVOS JUEGOS EN EL FUTURO -->
+        <article class="game-card game-card-slot" aria-label="Espacio reservado para próximo juego">
+          <div class="game-card-top">
+            <span class="badge badge-soon">PRÓXIMAMENTE</span>
+            <span class="game-genre">Nuevo título</span>
+          </div>
+          <div class="slot-placeholder" aria-hidden="true">
+            <span class="slot-plus">+</span>
+            <span class="slot-caption">Espacio libre</span>
+          </div>
+          <div class="game-card-body">
+            <h2 class="game-title">Próximo juego</h2>
+            <p class="game-desc">
+              Espacio preparado en la sala para sumar un nuevo minijuego web cuando esté listo.
+            </p>
+          </div>
+          <button type="button" class="btn btn-disabled btn-block" disabled>
+            En preparación
+          </button>
+        </article>
+
+        <article class="game-card game-card-slot" aria-label="Espacio reservado para futuro juego">
+          <div class="game-card-top">
+            <span class="badge badge-soon">PRÓXIMAMENTE</span>
+            <span class="game-genre">Nuevo título</span>
+          </div>
+          <div class="slot-placeholder" aria-hidden="true">
+            <span class="slot-plus">+</span>
+            <span class="slot-caption">Espacio libre</span>
+          </div>
+          <div class="game-card-body">
+            <h2 class="game-title">Más juegos pronto</h2>
+            <p class="game-desc">
+              La sala está pensada para crecer de a poco con nuevos desafíos cortos y livianos.
+            </p>
+          </div>
+          <button type="button" class="btn btn-disabled btn-block" disabled>
+            En preparación
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 2: SELECTOR DE MODOS — ARMÁ LA PC CONTRA RELOJ
+         ================================================================= -->
+    <section id="view-modes" class="view" aria-labelledby="modes-title" hidden>
+      <div class="view-nav-row">
+        <button type="button" class="btn btn-ghost btn-sm" id="btn-modes-back">
+          ← Volver a la sala
+        </button>
+      </div>
+
+      <div class="modes-header">
+        <span class="eyebrow">✦ ARMÁ LA PC CONTRA RELOJ</span>
+        <h1 id="modes-title" class="section-heading">Elegí un modo de juego</h1>
+        <p class="section-copy">
+          En celular tocá una pieza y luego su lugar en la PC. En compu también podés arrastrarla y soltarla. Cada error resta tiempo.
+        </p>
+      </div>
+
+      <div class="modes-grid" id="modes-grid"></div>
+    </section>
+
+    <!-- =================================================================
+         VISTA 3: JUEGO — ARMÁ LA PC CONTRA RELOJ
+         ================================================================= -->
+    <section id="view-game" class="view" aria-label="Armá la PC contra reloj" hidden>
+      <!-- HUD superior -->
+      <div class="game-hud">
+        <div class="hud-left">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-game-exit">
+            ← Modos
+          </button>
+          <span class="hud-mode-pill" id="hud-mode-label">FÁCIL</span>
+        </div>
+
+        <div class="hud-stats">
+          <div class="stat-box stat-timer" id="stat-timer-box" aria-live="off">
+            <span class="stat-label">TIEMPO</span>
+            <span class="stat-value" id="hud-timer">02:00</span>
+            <span class="penalty-pop" id="penalty-pop" aria-hidden="true">−5 s</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">PIEZAS</span>
+            <span class="stat-value" id="hud-progress">0/8</span>
+          </div>
+        </div>
+
+        <div class="hud-controls">
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-toggle-tutorial" aria-pressed="true">
+            Guía: ON
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-pause">
+            Pausa
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-restart">
+            Reiniciar
+          </button>
+        </div>
+      </div>
+
+      <!-- Barra de progreso visual -->
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="game-progress-fill"></div>
+      </div>
+
+      <!-- Tutorial paso a paso (Modo Fácil) -->
+      <aside class="tutorial-banner" id="tutorial-banner" aria-live="polite">
+        <div class="tutorial-head">
+          <span class="tutorial-step" id="tutorial-step">PASO 1 DE 8</span>
+          <strong class="tutorial-piece" id="tutorial-piece">Gabinete</strong>
+        </div>
+        <p class="tutorial-text" id="tutorial-text"></p>
+      </aside>
+
+      <!-- Mensajes de acierto / error -->
+      <div class="feedback-bar" id="feedback-bar" role="status" aria-live="polite"></div>
+
+      <!-- Área principal: PC + Bandeja de componentes -->
+      <div class="play-layout">
+        <!-- Tablero de la PC -->
+        <div class="board-panel">
+          <div class="panel-head">
+            <h2 class="panel-title">Estación de armado</h2>
+            <span class="selection-hint" id="selection-hint">Tocá o arrastrá una pieza</span>
+          </div>
+
+          <div class="workbench" id="workbench"></div>
+        </div>
+
+        <!-- Bandeja de piezas -->
+        <div class="tray-panel">
+          <div class="panel-head">
+            <h2 class="panel-title">Componentes</h2>
+            <span class="panel-sub" id="tray-remaining">8 restantes</span>
+          </div>
+
+          <div class="parts-tray" id="parts-tray"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal de Pausa -->
+  <div class="overlay" id="overlay-pause" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+    <div class="modal-card">
+      <span class="modal-icon" aria-hidden="true">⏸️</span>
+      <h2 id="pause-title" class="modal-title">Juego en pausa</h2>
+      <p class="modal-text">El reloj está detenido. Continuá cuando estés listo.</p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-block" id="btn-resume">Continuar</button>
+        <button type="button" class="btn btn-secondary btn-block" id="btn-pause-restart">Reiniciar</button>
+        <button type="button" class="btn btn-ghost btn-block" id="btn-pause-modes">Cambiar modo</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de Victoria / Derrota -->
+  <div class="overlay" id="overlay-result" role="dialog" aria-modal="true" aria-labelledby="result-title" hidden>
+    <div class="modal-card" id="result-card">
+      <span class="modal-icon" id="result-icon" aria-hidden="true">🏆</span>
+      <span class="badge" id="result-badge">VICTORIA</span>
+      <h2 id="result-title" class="modal-title">¡PC armada a tiempo!</h2>
+      <p class="modal-text" id="result-text"></p>
+
+      <div class="result-stats">
+        <div class="result-stat">
+          <span class="stat-label" id="result-time-label">TIEMPO FINAL</span>
+          <strong class="result-stat-value" id="result-elapsed">00:00.0</strong>
+        </div>
+        <div class="result-stat">
+          <span class="stat-label">TIEMPO RESTANTE</span>
+          <strong class="result-stat-value" id="result-remaining">00:00.0</strong>
+        </div>
+        <div class="result-stat">
+          <span class="stat-label">PIEZAS</span>
+          <strong class="result-stat-value" id="result-pieces">8 / 8</strong>
+        </div>
+        <div class="result-stat">
+          <span class="stat-label">ERRORES</span>
+          <strong class="result-stat-value" id="result-errors">0</strong>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-block" id="btn-result-replay">Jugar de nuevo</button>
+        <button type="button" class="btn btn-secondary btn-block" id="btn-result-modes">Cambiar modo</button>
+        <button type="button" class="btn btn-ghost btn-block" id="btn-result-hub">Volver a la sala</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Sala de Juegos · Kevin Martínez · HTML, CSS, JavaScript y Vite</p>
+  </footer>
+
+</body>
+</html>
